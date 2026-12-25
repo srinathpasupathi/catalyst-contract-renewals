@@ -1,0 +1,14 @@
+{
+  "name": "catalyst-contract-renewals",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Contract register with notice dates on Catalyst by Zoho",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci --prefix functions/contracts_api",
+    "key": "node dev/key.js",
+    "dev": "node dev/server.js",
+    "test": "node --test --test-timeout=30000"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "targets": ["contracts_api"],
+    "ignore": [],
+    "source": "functions"
+  }
+}

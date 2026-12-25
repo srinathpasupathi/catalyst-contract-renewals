@@ -1,0 +1,6 @@
+{
+  "name": "Example Team",
+  "zone": "Europe/London",
+  "kinds": ["Contract", "Licence", "Insurance", "Certificate"],
+  "remindDays": [90, 60, 30, 7]
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contracts</title>
+<link rel="icon" href="data:,">
+<style>/*style*/</style>
+</head>
+<body>
+<header>
+  <h1 id="title">Contracts</h1>
+  <p id="who" class="row" hidden><span id="name"></span> <button id="forget" type="button" class="plain">Forget my key</button></p>
+</header>
+<main>
+  <p id="notice" role="status"></p>
+  <form id="key-form" hidden>
+    <label>Your access key
+      <input name="key" type="password" autocomplete="off" required>
+    </label>
+    <p class="small">You get the key from whoever runs this page. It stays in this browser tab until you close it.</p>
+    <button>Open</button>
+  </form>
+
+  <div id="app" hidden>
+    <div id="groups"></div>
+    <details id="reminders"><summary id="reminders-title"></summary><ul id="reminders-list" class="list"></ul></details>
+    <h2>All contracts</h2>
+    <div class="tools">
+      <label>Search <input id="search" type="search" autocomplete="off"></label>
+      <label>Show <select id="filter">
+        <option value="running">Running</option><option value="over">Ended and closed</option><option value="all">All</option>
+      </select></label>
+    </div>
+    <p id="count" class="small"></p>
+    <ul id="contracts" class="list"></ul>
+    <section id="keeper" hidden>
+      <h2>For keepers</h2>
+      <div class="row">
+        <button id="new" type="button">Add a contract</button> <button id="import" type="button" class="plain">Import a CSV file</button>
+        <button id="csv-contracts" type="button" class="plain">CSV of all contracts</button> <button id="csv-history" type="button" class="plain">CSV of the history</button>
+      </div>
+    </section>
+  </div>
+</main>
+
+<dialog id="dialog" aria-labelledby="heading">
+  <h2 id="heading"></h2>
+  <p id="problem" class="bad" role="alert"></p>
+  <div id="detail"></div>
+  <p class="row"><button id="close" type="button" class="plain">Close</button></p>
+</dialog>
+<script>/*script*/</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+node_modules/
+.catalystrc
+.build/
+*.log
+.env
+# Has the hash of your key in it
+functions/contracts_api/catalyst-config.json
