@@ -4,6 +4,8 @@ A small register on Catalyst by Zoho for contracts, licences, insurances and cer
 
 I work on Catalyst at Zoho. This is my own example, not an official Zoho product.
 
+**About Catalyst by Zoho:** it is an [agent-ready, full-stack cloud](https://catalyst.zoho.com/). One project brings front-end hosting, functions, app hosting, databases, file storage, sign-in, jobs, events and AI services. Coding agents can work with it through [agent skills](https://catalyst.zoho.com/catalyst-agent-skills.html), an [MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/) and a [CLI mode without prompts](https://docs.catalyst.zoho.com/en/ai-toolkit/ni-cli/motivation/).
+
 - **The last day that counts.** Worked out from the end date, the notice period and the renewal, with short months, leap years and your time zone.
 - **One decision for each term.** Renew, cancel or renegotiate. If two people decide at the same moment, one decision counts and the other person is told.
 - **Each reminder once.** A daily check puts due reminders into a list. It can run twice, or miss a few days.
